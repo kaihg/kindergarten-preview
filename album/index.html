@@ -1,125 +1,195 @@
 <!DOCTYPE html>
-
-<html lang="zh-Hant-TW" data-type="place">
+<html lang="zh-Hant-TW">
 <head>
 <meta charset="utf-8">
-<link rel="icon" type="image/png" sizes="64x64" href="../assets/brand/little-snail-preschool-icon.png">
-<meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="page-type" content="place">
-<meta name="site-kind" content="other">
-<meta name="page-kind" content="place">
-<title>台中市私立小蝸牛幼兒園｜西屯 蒙特梭利幼兒園｜校園相簿版預覽</title>
-<meta name="description" content="[MOCK] 台中市西屯區蒙特梭利幼兒園。園所特色、環境照片、參觀方式與聯絡資訊。">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/brand/little-snail-preschool-icon.png">
+<title>台中市私立小蝸牛幼兒園｜西屯 蒙特梭利幼兒園</title>
+<meta name="description" content="台中市西屯區蒙特梭利幼兒園。從三個日常動作看見孩子的學習，看園所環境、教學特色、Facebook 日常與來園參觀資訊。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500&amp;family=Noto+Sans+TC:wght@400;500&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../site.css">
-<link rel="stylesheet" href="../casa-previews.css">
 <link rel="stylesheet" href="skin.css">
+<link rel="stylesheet" href="home.css">
+<script src="album.js" defer></script>
+<script src="home.js" defer></script>
 </head>
 <body>
 
-<header class="nav">
-  <div class="wrap">
-    <a class="brand" href="index.html" aria-label="小蝸牛幼兒園，回到首頁">
-      <img src="../assets/brand/little-snail-preschool-logo.png" width="176" height="41" alt="小蝸牛幼兒園 CASA Preschool">
-    </a>
-    <nav class="links" id="menu" aria-label="頁面導覽">
-      <a href="#features">園所特色</a>
-      <a href="#environment">園所環境</a>
-      <a href="founder.html">創辦人</a>
-      <a href="calendar.html">行事曆</a>
-      <a href="meals.html">每日餐點</a>
-      <a href="#visit">來園參觀</a>
-    </nav>
-    <button class="btn" type="button" popovertarget="contact-preview">加入 LINE 詢問</button>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="開啟選單"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16"/></svg></button>
-  </div>
-</header>
+<header class="site-head"></header>
 
-<main id="top">
+<main>
+  <section class="hero" role="region" aria-roledescription="carousel" aria-label="園所照片精選" aria-live="off" data-carousel>
+    <div class="hero-slides" id="hero-slides">
+      <div class="hero-slide is-active" role="group" aria-roledescription="slide" aria-label="1 / 3" data-slide>
+        <img src="../assets/school/classroom-work.webp" width="1600" height="1068" alt="兩位孩子在桌旁各自操作教具" fetchpriority="high">
+        <div class="wrap hero-copy">
+          <p class="kicker" lang="en">Little Snail / School album</p>
+          <h1 class="hero-title">小蝸牛的教室</h1>
+          <p class="hero-sub">台中西屯 · 蒙特梭利幼兒園</p>
+          <a class="hero-link" href="environment.html">瀏覽園所環境 ↓</a>
+        </div>
+      </div>
+      <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="2 / 3" aria-hidden="true" data-slide>
+        <img src="../assets/school/07-little-snail.webp" width="2400" height="1602" alt="女孩站在兒童高度的雙槽水盆前擰乾粉色布巾，水滴落入水槽" loading="eager" fetchpriority="low">
+        <div class="wrap hero-copy">
+          <p class="kicker" lang="en">Hands at work</p>
+          <h2 class="hero-title">用雙手探索</h2>
+          <p class="hero-sub">把觀察變成自己的發現</p>
+        </div>
+      </div>
+      <div class="hero-slide" role="group" aria-roledescription="slide" aria-label="3 / 3" aria-hidden="true" data-slide>
+        <img src="../assets/school/11-little-snail.webp" width="2400" height="1600" alt="四名孩子在戶外林地的粗樹枝與繩索上攀爬、站立與仰望" loading="eager" fetchpriority="low">
+        <div class="wrap hero-copy">
+          <p class="kicker" lang="en">Outdoors</p>
+          <h2 class="hero-title">從教室走向戶外</h2>
+          <p class="hero-sub">看看孩子活動的空間</p>
+        </div>
+      </div>
+    </div>
 
-  
-  <section class="cover"><img src="../assets/school/classroom-work.webp" width="1600" height="1068" alt="兩位孩子在桌旁各自操作教具" fetchpriority="high"><div class="wrap enter"><p class="eyebrow" lang="en">Little Snail / School album</p><h1>小蝸牛的教室</h1><p class="subtitle">台中西屯 · 蒙特梭利幼兒園</p><a class="album-link" href="#environment">瀏覽園所環境 ↓</a></div></section>
-<p class="preview-strip">風格預覽｜照片由園方提供，參觀與聯絡資訊為示範。</p>
-<section id="features"><div class="wrap chapter"><div class="work-pair" style="display:grid;gap:16px"><figure><img src="../assets/school/hands-at-work.webp" width="1080" height="721" alt="孩子的手在桌上排列圖形與動物模型" loading="lazy"></figure><figure><img src="../assets/school/practical-life.webp" width="1080" height="721" alt="孩子彎身握著拖把清潔地板" loading="lazy"></figure></div><div class="chapter-copy"><p class="eyebrow" lang="en">Field notes &nbsp; / &nbsp; 01</p><h2>園所特色</h2><p class="intro">參觀蒙特梭利教室，可以從三個地方看起：</p><ul><li>教具怎麼放？孩子能不能自己選、自己收？</li><li>孩子專心操作時，老師如何在旁觀察？</li><li>桌椅、櫃子和走道，怎麼配合孩子的身高？</li></ul></div></div></section><section id="environment"><div class="wrap chapter"><div class="chapter-copy"><p class="eyebrow" lang="en">Field notes &nbsp; / &nbsp; 02</p><h2>園所環境</h2><p>從室內走到戶外，看看孩子在哪裡工作、在哪裡活動。實際空間以來園參觀為準。</p><a class="more" href="#visit">查看參觀方式</a></div><figure><img src="../assets/school/classroom-space.webp" width="1080" height="721" alt="陽光下的教室裡有矮桌、開放櫃與工作毯" loading="lazy"></figure></div></section>
-<section class="band" id="daily">
+    <div class="hero-ui">
+      <div class="wrap hero-ui-inner">
+        <div class="hero-dots" role="group" aria-label="選擇照片">
+          <button class="hero-dot" type="button" data-dot aria-label="第 1 張：小蝸牛的教室" aria-current="true"></button>
+          <button class="hero-dot" type="button" data-dot aria-label="第 2 張：用雙手探索"></button>
+          <button class="hero-dot" type="button" data-dot aria-label="第 3 張：從教室走向戶外"></button>
+        </div>
+        <div class="hero-controls">
+          <button class="hero-arrow" type="button" data-prev aria-label="上一張" aria-controls="hero-slides">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m0 0 6-6m-6 6 6 6"/></svg>
+          </button>
+          <button class="hero-arrow" type="button" data-next aria-label="下一張" aria-controls="hero-slides">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m0 0-6-6m6 6-6 6"/></svg>
+          </button>
+          <button class="hero-toggle" type="button" data-toggle>暫停</button>
+        </div>
+      </div>
+    </div>
+    <p class="sr-only" aria-live="polite" data-carousel-status></p>
+  </section>
+
+  <section class="band" id="features" aria-labelledby="features-heading">
+    <div class="wrap album-chapter">
+      <div class="work-pair">
+        <figure class="photo"><img src="../assets/school/hands-at-work.webp" width="1080" height="721" alt="孩子在桌上排列圖形和動物模型" loading="lazy"></figure>
+        <figure class="photo"><img src="../assets/school/practical-life.webp" width="1080" height="721" alt="孩子握著拖把清潔地板" loading="lazy"></figure>
+      </div>
+      <div class="chapter-copy">
+        <p class="kicker" lang="en">Field notes　/　01</p>
+        <h2 id="features-heading">園所特色</h2>
+        <p>參觀蒙特梭利教室，可以從三個地方看起：</p>
+        <ul>
+          <li>教具怎麼放？孩子能不能自己選、自己收？</li>
+          <li>孩子專心操作時，老師如何在旁觀察？</li>
+          <li>桌椅、櫃子和走道，怎麼配合孩子的身高？</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="band tint" id="environment" aria-labelledby="environment-heading">
+    <div class="wrap album-chapter">
+      <div class="chapter-copy">
+        <p class="kicker" lang="en">Field notes　/　02</p>
+        <h2 id="environment-heading">園所環境</h2>
+        <p>從室內走到戶外，看看孩子在哪裡工作、在哪裡活動。</p>
+        <p><a href="environment.html">走進園所環境 →</a></p>
+      </div>
+      <figure class="photo"><img src="../assets/school/classroom-space.webp" width="1080" height="721" alt="教室裡的矮桌、開放櫃與工作毯" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="band" id="moments">
     <div class="wrap">
-      <h2>看園所日常</h2>
-      <div class="side">
-        <p>孩子們每天的活動影片，都放在我們的 Facebook 粉專。</p>
-        <a class="more" href="https://www.facebook.com/p/%E5%B0%8F%E8%9D%B8%E7%89%9B%E5%B9%BC%E5%85%92%E5%9C%92%E6%89%98%E5%AC%B0%E4%B8%AD%E5%BF%83-61551929941103/">到 Facebook 看園所日常</a>
+      <p class="kicker" lang="en">Three moments &nbsp;/&nbsp; 教室觀察</p>
+      <h2>從三個小動作，看見教室裡的學習</h2>
+      <p>第一次認識蒙特梭利，不必先記教具名稱。看看孩子的雙手，正在解決什麼問題。</p>
+      <ul class="tiles moments">
+        <li class="moment">
+          <figure class="photo">
+            <img src="../assets/school/07-little-snail.webp" width="2400" height="1602" alt="女孩站在兒童高度的雙槽水盆前擰乾粉色布巾，水滴落入水槽" loading="lazy">
+          </figure>
+          <h3>把布巾擰乾</h3>
+          <p>握住、轉動，再看看水滴落在哪裡。一塊布巾就能讓孩子練習控制力道。</p>
+        </li>
+        <li class="moment">
+          <figure class="photo">
+            <img src="../assets/school/06-little-snail.webp" width="1477" height="1108" alt="孩子跪坐在地毯上，用藍色拼片對應白卡上的幾何圖形" loading="lazy">
+          </figure>
+          <h3>把形狀配成一對</h3>
+          <p>手中的藍色拼片能蓋住哪個輪廓？轉一個方向試試，比聽答案更直接。</p>
+        </li>
+        <li class="moment">
+          <figure class="photo">
+            <img src="../assets/school/04-little-snail.webp" width="2400" height="1602" alt="孩子坐在白桌邊，從多格木盒挑出紅藍字卡並排列" loading="lazy">
+          </figure>
+          <h3>讓符號有了位置</h3>
+          <p>從木盒裡取出字卡，一張張排開。看得見的順序，也成了思考的線索。</p>
+        </li>
+      </ul>
+      <p class="moments-cta"><a class="button" href="learning.html">看五種教學特色</a></p>
+    </div>
+  </section>
+
+  <section class="band tint" id="start">
+    <div class="wrap split">
+      <figure class="photo start-photo">
+        <img src="../assets/school/10-little-snail.webp" width="1602" height="2400" alt="孩子站在木地板教室中觀察手上的細繩" loading="lazy">
+      </figure>
+      <div>
+        <p class="kicker" lang="en">Before you visit &nbsp;/&nbsp; 導讀</p>
+        <h2>來園前，先從這裡開始</h2>
+        <p>想知道老師怎麼陪伴孩子，可以先讀教育理念；想了解每天會在哪裡活動，可以從教室一路看到空中花園。最後把最在意的問題帶到參觀現場。</p>
+        <ul class="entry-links">
+          <li><a href="about.html"><span>認識小蝸牛</span><span aria-hidden="true">→</span></a></li>
+          <li><a href="environment.html"><span>走進園所環境</span><span aria-hidden="true">→</span></a></li>
+          <li><a href="admissions.html"><span>詢問入學與參觀</span><span aria-hidden="true">→</span></a></li>
+        </ul>
       </div>
     </div>
   </section>
 
-  
-  <section id="visit" style="padding-top:var(--pad)">
+  <section class="band orange" id="daily">
+    <div class="wrap split">
+      <div>
+        <p class="kicker" lang="en">School life &nbsp;/&nbsp; 園所日常</p>
+        <h2>看園所日常</h2>
+        <p>孩子們每天的活動影片，都放在我們的 Facebook 粉專。</p>
+      </div>
+      <p><a class="button" href="https://www.facebook.com/p/%E5%B0%8F%E8%9D%B8%E7%89%9B%E5%B9%BC%E5%85%92%E5%9C%92%E6%89%98%E5%AC%B0%E4%B8%AD%E5%BF%83-61551929941103/" target="_blank" rel="noopener">到 Facebook 看園所日常</a></p>
+    </div>
+  </section>
+
+  <section class="band" id="visit">
     <div class="wrap">
-      <div class="head" style="margin-bottom:24px"><h2>來園參觀</h2></div>
-      <a class="type-moment" href="https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E7%A6%8F%E6%9E%97%E9%87%8C%E7%A6%8F%E7%A7%91%E8%B7%AF658%E5%B7%B79%E5%BC%847%E8%99%9F">臺中市西屯區福林里<wbr>福科路658巷9弄7號</a>
-      <div class="grid">
-        <div class="s6 panel">
-          <dl>
-            <div><dt>電話<span class="mock">MOCK</span></dt><dd>04-0000-0000（示範）</dd></div>
-            <div><dt>參觀時間<span class="mock">MOCK</span></dt><dd>週一至週五 上午 10:00–11:30，請先用 LINE 或電話預約。</dd></div>
-            <div><dt>收托年齡與班別<span class="mock">MOCK</span></dt><dd>2 歲至入小學前，分幼幼班、小班、中班、大班。</dd></div>
-          </dl>
+      <p class="kicker" lang="en">Visit &nbsp;/&nbsp; 來園參觀</p>
+      <h2>來園參觀</h2>
+      <div class="split home-visit">
+        <div>
+          <p class="visit-address"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E7%A6%8F%E6%9E%97%E9%87%8C%E7%A6%8F%E7%A7%91%E8%B7%AF658%E5%B7%B79%E5%BC%847%E8%99%9F">臺中市西屯區福林里福科路658巷9弄7號</a></p>
+          <p>參觀時間與預約方式，請先看<a href="admissions.html">申請入學</a>。</p>
+          <p class="visit-cta"><a class="button" href="admissions.html">詢問參觀</a></p>
         </div>
-        <div class="s6 map">
+        <div class="home-map">
           <iframe title="小蝸牛幼兒園地圖" loading="lazy" src="https://maps.google.com/maps?q=%E8%87%BA%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E7%A6%8F%E6%9E%97%E9%87%8C%E7%A6%8F%E7%A7%91%E8%B7%AF658%E5%B7%B79%E5%BC%847%E8%99%9F&amp;hl=zh-TW&amp;output=embed"></iframe>
         </div>
       </div>
     </div>
   </section>
-
-  
-  <section id="faq">
-    <div class="wrap">
-      <div class="head"><h2>常見問題<span class="mock">MOCK</span></h2></div>
-      <div class="grid">
-        <div class="s6 qa"><h3>幾歲可以入園？</h3><p>2 歲至入小學前。</p></div>
-        <div class="s6 qa"><h3>怎麼預約參觀？</h3><p>請用 LINE 或電話預約，參觀時間為週一至週五上午 10:00–11:30。</p></div>
-        <div class="s6 qa"><h3>園所在哪裡？</h3><p>臺中市西屯區福林里福科路658巷9弄7號。</p></div>
-        <div class="s6 qa"><h3>有哪些班別？</h3><p>幼幼班、小班、中班、大班。</p></div>
+  <section class="band tint" aria-labelledby="album-close">
+    <div class="wrap album-chapter">
+      <div class="chapter-copy">
+        <p class="kicker" lang="en">Little Snail　/　Outdoors</p>
+        <h2 id="album-close">歡迎來參觀，看看孩子的一天</h2>
+        <p><a href="admissions.html">了解入學與參觀方式 →</a></p>
       </div>
+      <figure class="photo"><img src="../assets/school/outdoors.webp" alt="孩子在藍天下的草地上活動" loading="lazy"></figure>
     </div>
   </section>
-
-  
-  <section class="close">
-    <div class="wrap grid">
-      <div class="s7">
-        <h2>歡迎來參觀，看看孩子的一天</h2>
-        <p>先加入 LINE，我們會回覆適合的參觀時間。<span class="mock">MOCK</span></p>
-      </div>
-      <a class="s5 ph ph--sq" href="#visit" aria-label="來園參觀"><img src="../assets/school/outdoors.webp" width="1080" height="1440" alt="孩子在藍天與樹林旁的草地上活動" loading="lazy"></a>
-    </div>
-  </section>
-
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="grid cols">
-      <div class="s6"><span class="label">地址</span><p><a href="https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%B1%AF%E5%8D%80%E7%A6%8F%E6%9E%97%E9%87%8C%E7%A6%8F%E7%A7%91%E8%B7%AF658%E5%B7%B79%E5%BC%847%E8%99%9F">臺中市西屯區福林里福科路658巷9弄7號</a></p></div>
-      <div class="s3"><span class="label">參觀時間<span class="mock">MOCK</span></span><p>週一至週五<br>10:00–11:30</p></div>
-      <div class="s3"><span class="label">頁面</span>
-        <ul><li><a href="index.html#features">園所特色</a></li><li><a href="index.html#environment">園所環境</a></li><li><a href="founder.html">創辦人</a></li><li><a href="calendar.html">行事曆</a></li><li><a href="meals.html">每日餐點</a></li><li><a href="index.html#visit">來園參觀</a></li></ul>
-      </div>
-    </div>
-    <div class="legal">
-      <span>© 台中市私立小蝸牛幼兒園</span>
-      <a href="credits.html">照片由園方提供</a>
-      <span>PROTOTYPE：標有 MOCK 的內容未經園方確認，不可上線。</span>
-    </div>
-  </div>
-</footer>
+<footer class="site-foot"></footer>
 
-<nav class="actionbar" aria-label="快速聯絡"><button class="btn" type="button" popovertarget="contact-preview">加入 LINE 詢問</button></nav>
-
-<aside popover id="contact-preview" role="dialog" aria-labelledby="contact-title"><h2 id="contact-title">LINE 聯絡預覽</h2><p>正式帳號尚未開通，這個預覽不會送出訊息。</p><button class="btn" popovertarget="contact-preview" popovertargetaction="hide">返回頁面</button></aside>
-<script src="../site.js"></script>
 </body>
 </html>

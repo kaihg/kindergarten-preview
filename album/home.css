@@ -380,3 +380,6 @@
     transition: none;
   }
 }
+
+.hero-ui .hero-ui-inner { justify-content:center }
+.hero-dots { margin:0 }

@@ -72,3 +72,14 @@ figure.photo figcaption { position:absolute; bottom:8%; left:50%; transform:tran
   .tiles,.split,.admission-layout { grid-template-columns:1fr }
   .station .photo { aspect-ratio:3/2 }
 }
+
+/* Photo stories read in the same sequence on phones and desktops. */
+main:has(.page-intro) .split:has(> figure.photo) {
+  display:flex; flex-direction:column; align-items:stretch; gap:.7rem;
+  max-inline-size:760px;
+}
+main:has(.page-intro) .split:has(> figure.photo) > div { display:contents }
+main:has(.page-intro) .split:has(> figure.photo) .kicker { order:-3; margin:0 }
+main:has(.page-intro) .split:has(> figure.photo) h2 { order:-2 }
+main:has(.page-intro) .split > figure.photo { order:-1; width:100%; aspect-ratio:2; margin:.35rem 0 }
+.admission-layout h2 + .photo { margin-block:1rem }

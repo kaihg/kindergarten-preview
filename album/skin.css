@@ -44,7 +44,7 @@ figure.photo figcaption { position:absolute; bottom:8%; left:50%; transform:tran
 .page-links a { display:flex; min-height:44px; align-items:center; text-decoration:none; font-weight:650; font-size:1rem }
 .page-links a:hover,.page-links a[aria-current="page"] { text-decoration:underline; text-decoration-thickness:2px }
 .album-line { background:var(--brown); color:white; font-size:.95rem }
-.site-foot { background:#37271f; color:var(--paper); padding-block:30px }
+.site-foot { background:#12666a; color:var(--paper); padding-block:16px }
 .foot-inner { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px 30px }
 .foot-inner p,.foot-inner a { font-size:.93rem }
 .contact-dialog { border:1px solid var(--rule); border-radius:18px; padding:28px; width:min(90vw,430px); background:var(--paper); color:var(--brown) }
@@ -68,7 +68,8 @@ figure.photo figcaption { position:absolute; bottom:8%; left:50%; transform:tran
   .page-links { justify-content:space-evenly; width:100%; flex-wrap:nowrap; gap:2px }
   .page-links a { font-size:clamp(13px,3.7vw,16px) }
   .album-line { position:fixed; bottom:max(9px,env(safe-area-inset-bottom)); left:50%; transform:translateX(-50%); box-shadow:0 2px 8px #2e1b1940; white-space:nowrap }
-  .site-foot { padding-bottom:calc(80px + env(safe-area-inset-bottom)) }
+  .site-foot { padding:10px 0 calc(58px + env(safe-area-inset-bottom)) }
+  .foot-inner { gap:2px 14px; line-height:1.45 }
   .tiles,.split,.admission-layout { grid-template-columns:1fr }
   .station .photo { aspect-ratio:3/2 }
 }

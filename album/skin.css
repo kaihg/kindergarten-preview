@@ -57,6 +57,13 @@ figure.photo figcaption { position:absolute; bottom:8%; left:50%; transform:tran
 .inquiry legend { font-size:1.4rem; font-weight:700; margin-bottom:.5rem }
 .inquiry label { display:block; margin-top:13px; font-weight:600; font-size:1rem }
 .inquiry :is(input:not([type=checkbox]),textarea,select) { display:block; width:100%; border:1px solid #937e6d; border-radius:6px; min-height:44px; margin-top:4px; padding:8px 10px; font:inherit; color:inherit; background:#fffcf8 }
+/* Keep the options inside the page in Chromium's streamed preview. */
+@supports (appearance:base-select) {
+  .inquiry select, .inquiry select::picker(select) { appearance:base-select }
+  .inquiry select { display:flex; align-items:center; justify-content:space-between }
+  .inquiry select::picker(select) { background:#fffcf8; color:var(--brown); border:1px solid #937e6d; border-radius:6px }
+  .inquiry option { min-height:44px; padding:8px 10px }
+}
 .inquiry input[type=checkbox] { width:19px; height:19px; vertical-align:middle }
 .inquiry button { margin-top:22px }.inquiry small { color:var(--quiet) }
 .inquiry dl { display:grid; grid-template-columns:max-content minmax(0,1fr); gap:.5rem 1rem }.inquiry dd { margin:0; overflow-wrap:anywhere; white-space:pre-wrap }

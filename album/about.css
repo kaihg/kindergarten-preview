@@ -1,0 +1,39 @@
+#team, #portraits { scroll-margin-top:110px }
+.mock-note { color:var(--quiet); font-size:.94rem }
+.team-album { position:relative; min-width:0; margin:1.25rem 0 0; padding:0; border:0 }
+.team-album :is(legend,input) { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+.team-album label { display:inline-grid; place-items:center; min-height:44px; padding:0 1.25rem; border:1px solid var(--rule); border-radius:40px; font-weight:650; cursor:pointer }
+.team-album input:checked + label { color:white; background:var(--brown); border-color:var(--brown) }
+.team-album input:focus-visible + label { outline:3px solid #005591; outline-offset:3px }
+.team-window { margin-top:1rem; overflow:hidden; border-radius:18px; background:var(--cream) }
+.team-film { display:flex; transition:transform .4s ease }
+#show-a:checked ~ .team-window .team-film { transform:translateX(-100%) }
+#show-b:checked ~ .team-window .team-film { transform:translateX(-200%) }
+.team-profile { flex:0 0 100%; min-width:0; display:grid; grid-template-columns:minmax(0,2fr) minmax(0,3fr); align-items:center; visibility:hidden; transition:visibility 0s .4s }
+#show-director:checked ~ .team-window article:nth-child(1),
+#show-a:checked ~ .team-window article:nth-child(2),
+#show-b:checked ~ .team-window article:nth-child(3) { visibility:visible; transition-delay:0s }
+.team-profile img { width:min(100%,300px); aspect-ratio:4/5; object-fit:cover; justify-self:center }
+.team-profile > div { padding:clamp(20px,4vw,54px) }
+.team-profile h3 { font-size:clamp(1.5rem,3vw,2.25rem) }
+.team-profile dl { display:grid; grid-template-columns:auto 1fr; gap:.65rem 1rem; margin:1rem 0 0 }
+.team-profile dt { font-weight:700 }
+.team-profile dd { margin:0; max-width:30em }
+.portrait-wall { list-style:none; padding:0; margin:1.5rem 0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(12px,2vw,24px) }
+.portrait-wall li { border-radius:12px; overflow:hidden; background:var(--cream); transition:transform .2s ease,box-shadow .2s ease }
+.portrait-wall img { width:100%; aspect-ratio:1; object-fit:cover }
+.portrait-wall figcaption { padding:12px 14px 16px; line-height:1.4 }
+.portrait-wall strong,.portrait-wall span { display:block }
+.portrait-wall span { font-size:.9rem; color:var(--quiet) }
+@media (hover:hover) { .portrait-wall li:hover { transform:translateY(-6px); box-shadow:0 10px 20px #38251924 } }
+.portrait-credits { font-size:.9rem; color:var(--quiet) }
+@media(min-width:1160px) { .portrait-wall { grid-template-columns:repeat(6,minmax(0,1fr)) } }
+@media(max-width:650px) {
+  .team-profile { grid-template-columns:1fr; align-content:start }
+  .team-profile img { width:min(100%,240px) }
+  .portrait-wall { grid-template-columns:repeat(2,minmax(0,1fr)) }
+}
+@media(prefers-reduced-motion:reduce) {
+  .team-film,.team-profile,.portrait-wall li { transition:none }
+  .portrait-wall li:hover { transform:none }
+}

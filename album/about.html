@@ -6,8 +6,9 @@
 <meta name="robots" content="noindex,nofollow">
 <link rel="icon" type="image/png" sizes="64x64" href="../assets/brand/little-snail-preschool-icon.png">
 <title>關於我們｜台中市私立小蝸牛幼兒園</title>
-<meta name="description" content="認識小蝸牛：先理解孩子，再決定何時伸出手。創辦人與師資簡介、教育理念、蒙特梭利與 Julia Child，以及家長選園時可以觀察的重點。">
+<meta name="description" content="認識小蝸牛的師資與教育理念，看看曾在蒙特梭利教室學習的人物，以及家長參觀時可以留意的細節。">
 <link rel="stylesheet" href="skin.css">
+<link rel="stylesheet" href="about.css">
 <script src="album.js" defer></script>
 </head>
 <body>
@@ -24,17 +25,39 @@
     </div>
   </section>
 
-  <section class="band">
-    <div class="wrap split">
-      <figure class="photo">
-        <img src="../assets/school/01-little-snail.webp" width="2400" height="1602" alt="兩名女孩在木桌旁操作分格木盤裡的紅藍字母與色筆" loading="lazy">
-      </figure>
-      <div>
-        <p class="kicker" lang="en">01 &nbsp;/&nbsp; 創辦人與師資</p>
-        <h2>創辦人與師資簡介</h2>
-        <p>認識園所，不只看一張師資表。參觀時可以請老師說說最近一次觀察：孩子在哪一步遇到困難？老師如何判斷該再等一下，或做一次示範？</p>
-        <p>創辦人及教師的正式簡介待園方提供；本頁先保留位置，不補寫未經確認的學經歷。</p>
-      </div>
+  <section class="band" id="team" aria-labelledby="team-title">
+    <div class="wrap">
+      <p class="kicker">01 &nbsp;/&nbsp; 創辦人與師資</p>
+      <h2 id="team-title">創辦人與師資簡介</h2>
+      <p class="mock-note">[MOCK] 以下人像與學經歷皆為示意，並非園方實際師資。</p>
+      <fieldset class="team-album">
+        <legend>選擇師資介紹</legend>
+        <input id="show-director" name="team-slide" type="radio" checked><label for="show-director">園長</label>
+        <input id="show-a" name="team-slide" type="radio"><label for="show-a">老師 A</label>
+        <input id="show-b" name="team-slide" type="radio"><label for="show-b">老師 B</label>
+        <div class="team-window">
+          <div class="team-film">
+            <article class="team-profile">
+              <img src="staff/director.webp" alt="園長示意人像，非本人" loading="lazy">
+              <div><p class="kicker">01 / 03　師資示意</p><h3>園長</h3>
+                <dl><dt>學歷</dt><dd>幼兒教育研究所碩士</dd><dt>經歷</dt><dd>從混齡班帶班開始，後來陪伴新進老師做教室觀察，和老師一起討論何時示範、何時再等一下。</dd></dl>
+              </div>
+            </article>
+            <article class="team-profile">
+              <img src="staff/teacher-a.webp" alt="老師 A 示意人像，非本人" loading="lazy">
+              <div><p class="kicker">02 / 03　師資示意</p><h3>老師 A</h3>
+                <dl><dt>學歷</dt><dd>幼兒教育學系學士</dd><dt>經歷</dt><dd>曾帶領混齡班的日常生活練習，陪孩子從倒水、擰抹布開始，一步步照顧自己的工作桌。</dd></dl>
+              </div>
+            </article>
+            <article class="team-profile">
+              <img src="staff/teacher-b.webp" alt="老師 B 示意人像，非本人" loading="lazy">
+              <div><p class="kicker">03 / 03　師資示意</p><h3>老師 B</h3>
+                <dl><dt>學歷</dt><dd>兒童與家庭學系學士</dd><dt>經歷</dt><dd>曾規劃幼兒共讀與語言活動，喜歡把散步時撿到的葉子帶回教室，讓孩子說說自己的發現。</dd></dl>
+              </div>
+            </article>
+          </div>
+        </div>
+      </fieldset>
     </div>
   </section>
 
@@ -60,17 +83,20 @@
     </div>
   </section>
 
-  <section class="band">
-    <div class="wrap split">
-      <div>
-        <p class="kicker" lang="en">03 &nbsp;/&nbsp; 蒙特梭利與名人榜</p>
-        <h2>關於蒙特梭利</h2>
-        <p>瑪麗亞・蒙特梭利是義大利醫師與教育家，主張從觀察孩子開始。她相信孩子會自己選擇、自己動手，成人要做的是把環境準備好，並在需要時示範一小步。</p>
-        <p>美國料理作家 Julia Child 曾在著作中回憶自己的蒙特梭利求學經驗，並鼓勵家長讓孩子親手參與備餐。</p>
-      </div>
-      <figure class="photo">
-        <img src="../assets/school/03-little-snail.webp" width="2400" height="1602" alt="短髮男孩站在白色圓桌旁低頭寫字，桌面有紙、托盤與色筆" loading="lazy">
-      </figure>
+  <section class="band" id="portraits" aria-labelledby="portraits-title">
+    <div class="wrap">
+      <p class="kicker">03 &nbsp;/&nbsp; 蒙特梭利與名人榜</p>
+      <h2 id="portraits-title">他們也曾在蒙特梭利教室學習</h2>
+      <p>從籃球場到廚房，這六位人物走上了不同的路。這裡介紹的是他們的求學經歷，並非本園校友或代言人。</p>
+      <ul class="portrait-wall">
+        <li><figure><img src="portraits/stephen-curry.webp" alt="" loading="lazy"><figcaption><strong>史蒂芬・柯瑞</strong><span lang="en">Stephen Curry</span>籃球員</figcaption></figure></li>
+        <li><figure><img src="portraits/julia-child.webp" alt="" loading="lazy"><figcaption><strong>茱莉亞・柴爾德</strong><span lang="en">Julia Child</span>料理作家</figcaption></figure></li>
+        <li><figure><img src="portraits/anne-frank.webp" alt="" loading="lazy"><figcaption><strong>安妮・法蘭克</strong><span lang="en">Anne Frank</span>《安妮日記》作者</figcaption></figure></li>
+        <li><figure><img src="portraits/jeff-bezos.webp" alt="" loading="lazy"><figcaption><strong>傑夫・貝佐斯</strong><span lang="en">Jeff Bezos</span>Amazon 創辦人</figcaption></figure></li>
+        <li><figure><img src="portraits/larry-page.webp" alt="" loading="lazy"><figcaption><strong>賴瑞・佩吉</strong><span lang="en">Larry Page</span>Google 共同創辦人</figcaption></figure></li>
+        <li><figure><img src="portraits/sergey-brin.webp" alt="" loading="lazy"><figcaption><strong>謝爾蓋・布林</strong><span lang="en">Sergey Brin</span>Google 共同創辦人</figcaption></figure></li>
+      </ul>
+      <a class="portrait-credits" href="credits.html#portraits">查看人物資料與照片來源</a>
     </div>
   </section>
 

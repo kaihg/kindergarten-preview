@@ -1,21 +1,21 @@
 <!doctype html>
 <html lang="zh-Hant-TW"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
-<title>申請入學與參觀｜小蝸牛幼兒園</title><link rel="icon" href="../assets/brand/little-snail-preschool-icon.png"><link rel="stylesheet" href="skin.css"><script defer src="album.js"></script><script defer src="inquiry.js"></script></head><body>
+<title>預約參訪｜小蝸牛幼兒園</title><link rel="icon" href="../assets/brand/little-snail-preschool-icon.png"><link rel="stylesheet" href="skin.css?v=visit-picker"><script defer src="album.js"></script><script defer src="inquiry.js"></script></head><body>
 <header class="site-head"></header><main>
 <section class="page-intro">
   <img class="intro-photo" src="../assets/school/classroom-work.webp" alt="兩位孩子在教室中操作材料" fetchpriority="high">
   <div class="wrap"><span class="kicker">ADMISSIONS ／ 入學與參觀</span><h1>申請之前，先認識彼此</h1><p>帶著你最想知道的一件事，開始準備第一次來園。</p></div>
 </section>
 <section class="wrap band admission-layout"><div><h2>歡迎來到小蝸牛</h2><img class="photo" src="../assets/school/03-little-snail.webp" alt="孩子在桌邊專心作畫"><p>如果你在網站上看過孩子工作的照片，也認同讓孩子自己選擇、動手嘗試的學習方式，歡迎你走進小蝸牛的教室。</p><p>我們重視蒙特梭利教育中的觀察與陪伴。來園時，不妨告訴我們孩子最近著迷的事，或你對入園生活的掛心。我們會從這些問題開始，陪你看環境、談適應，一起想想什麼適合你的孩子。</p></div>
-<div class="inquiry"><form id="inquiry-form" autocomplete="off"><fieldset disabled><legend>入學與參觀意向</legend><p id="notice">本機試填，不是正式申請。資料只用來在此頁確認，不傳送、不儲存。請勿填寫孩子全名、證件或健康資料。</p>
-<label>預計入學年度（必填）<input name="year" required maxlength="20" placeholder="例如：116 學年度"></label>
-<label>孩子出生年月（必填）<input type="month" name="birth" required></label>
+<div class="inquiry"><form id="inquiry-form" autocomplete="off"><fieldset disabled><legend>預約參訪</legend>
+<label>預計入學年度（必填）<select name="year" required><option value="">請選擇學年度</option></select></label>
+<label>孩子出生年月日（必填）<input type="date" name="birth" required></label>
 <label>家長或監護人稱呼（必填）<input name="guardian" required maxlength="40"></label>
 <label>聯絡 Email（必填）<input type="email" name="email" required></label>
 <label>聯絡電話（選填）<input type="tel" name="phone" maxlength="25"></label>
 <label>我想了解（必填）<select name="interest" required><option value="">請選擇</option><option>預約參觀</option><option>詢問入學</option><option>了解招生活動</option></select></label>
 <label>想先詢問的事（選填）<textarea name="question" rows="3" maxlength="600"></textarea></label>
-<label><input type="checkbox" required> 我了解這是本機試填，園方不會收到這次填寫的資料。</label><button type="submit" class="button">檢查填寫內容</button></fieldset><noscript>請開啟 JavaScript 使用本機試填；本頁不提供收件服務。</noscript></form>
+<button type="submit" class="button">送出</button></fieldset><noscript>請開啟 JavaScript 使用表單；本頁不提供收件服務。</noscript></form>
 <section id="inquiry-review" hidden aria-labelledby="review-title"><h2 id="review-title" tabindex="-1">確認填寫內容</h2><p>尚未送出，園方不會收到資料。</p><dl></dl><button type="button" id="revise" class="button">返回修改</button> <button type="button" id="discard" class="button">清除資料</button></section></div>
 </section></main><footer class="site-foot"></footer></body></html>

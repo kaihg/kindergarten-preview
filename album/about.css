@@ -19,6 +19,7 @@
 .team-profile dl { display:grid; grid-template-columns:auto 1fr; gap:.65rem 1rem; margin:1rem 0 0 }
 .team-profile dt { font-weight:700 }
 .team-profile dd { margin:0; max-width:30em }
+.alumni-title { margin-top:2rem }
 .portrait-wall { list-style:none; padding:0; margin:1.5rem 0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(12px,2vw,24px) }
 .portrait-wall li { border-radius:12px; overflow:hidden; background:var(--cream); transition:transform .2s ease,box-shadow .2s ease }
 .portrait-wall img { width:100%; aspect-ratio:1; object-fit:cover }

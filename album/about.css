@@ -1,4 +1,8 @@
 #team, #portraits { scroll-margin-top:110px }
+.band .wrap > p { max-width:48em }
+.founder-message { display:grid; grid-template-columns:minmax(0,240px) minmax(0,40em); align-items:center; gap:clamp(20px,4vw,54px); margin:1.25rem 0 3rem }
+.founder-message img { width:100%; height:auto; border-radius:12px }
+.founder-message blockquote { margin:1.2rem 0 0; padding-inline-start:1rem; border-inline-start:3px solid var(--orange) }
 .mock-note { color:var(--quiet); font-size:.94rem }
 .team-album { position:relative; min-width:0; margin:1.25rem 0 0; padding:0; border:0 }
 .team-album :is(legend,input) { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
@@ -7,12 +11,10 @@
 .team-album input:focus-visible + label { outline:3px solid #005591; outline-offset:3px }
 .team-window { margin-top:1rem; overflow:hidden; border-radius:18px; background:var(--cream) }
 .team-film { display:flex; transition:transform .4s ease }
-#show-a:checked ~ .team-window .team-film { transform:translateX(-100%) }
-#show-b:checked ~ .team-window .team-film { transform:translateX(-200%) }
+#show-b:checked ~ .team-window .team-film { transform:translateX(-100%) }
 .team-profile { flex:0 0 100%; min-width:0; display:grid; grid-template-columns:minmax(0,2fr) minmax(0,3fr); align-items:center; visibility:hidden; transition:visibility 0s .4s }
-#show-director:checked ~ .team-window article:nth-child(1),
-#show-a:checked ~ .team-window article:nth-child(2),
-#show-b:checked ~ .team-window article:nth-child(3) { visibility:visible; transition-delay:0s }
+#show-a:checked ~ .team-window article:nth-child(1),
+#show-b:checked ~ .team-window article:nth-child(2) { visibility:visible; transition-delay:0s }
 .team-profile img { width:min(100%,300px); aspect-ratio:4/5; object-fit:cover; justify-self:center }
 .team-profile > div { padding:clamp(20px,4vw,54px) }
 .team-profile h3 { font-size:clamp(1.5rem,3vw,2.25rem) }
@@ -30,6 +32,8 @@
 .portrait-credits { font-size:.9rem; color:var(--quiet) }
 @media(min-width:1160px) { .portrait-wall { grid-template-columns:repeat(6,minmax(0,1fr)) } }
 @media(max-width:650px) {
+  .founder-message { grid-template-columns:1fr }
+  .founder-message img { width:min(65%,220px) }
   .team-profile { grid-template-columns:1fr; align-content:start }
   .team-profile img { width:min(100%,240px) }
   .portrait-wall { grid-template-columns:repeat(2,minmax(0,1fr)) }

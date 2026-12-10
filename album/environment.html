@@ -9,10 +9,7 @@
 <meta name="description" content="看看小蝸牛幼兒園的一樓入口、教室環境、備餐、三樓大空間教室與四樓空中花園。">
 <link rel="stylesheet" href="skin.css">
 <style>
-#entrance-photo { object-position:center bottom }
-.entrance-picker { display:flex; flex-wrap:wrap; gap:0 .8rem; margin:0; padding:0; border:0 }
-.entrance-picker legend { font-weight:650 }
-.entrance-picker label { display:inline-flex; gap:.25rem; align-items:center; min-height:44px; cursor:pointer }
+#entrance figure.photo { aspect-ratio:4/3; border-radius:12px }
 </style>
 <script src="album.js" defer></script>
 </head>
@@ -33,15 +30,8 @@
     <div class="wrap split">
       <h2>一樓入口</h2>
       <figure class="photo">
-        <img id="entrance-photo" src="../assets/school/entrance-2186.webp" width="1080" height="1440" alt="一樓入口，候選照片 2186" loading="lazy">
+        <img src="../assets/school/entrance-2188.webp" width="880" height="660" alt="一樓入口的白色大門、扶手與門前走道" loading="lazy">
       </figure>
-      <fieldset class="entrance-picker">
-        <legend>預覽入口照片</legend>
-        <label><input type="radio" name="entrance" value="2186" checked>2186</label>
-        <label><input type="radio" name="entrance" value="2187">2187</label>
-        <label><input type="radio" name="entrance" value="2188">2188</label>
-        <label><input type="radio" name="entrance" value="2189">2189</label>
-      </fieldset>
     </div>
   </section>
 
@@ -92,17 +82,6 @@
   </section>
 
 </main>
-<script>
-  const picker = document.querySelector('.entrance-picker');
-  const entrancePhoto = document.querySelector('#entrance-photo');
-  function previewEntrance() {
-    const number = picker.querySelector(':checked').value;
-    entrancePhoto.src = `../assets/school/entrance-${number}.webp`;
-    entrancePhoto.alt = `一樓入口，候選照片 ${number}`;
-  }
-  picker.addEventListener('change', previewEntrance);
-  window.addEventListener('pageshow', previewEntrance);
-</script>
 
 <footer class="site-foot"></footer>
 
